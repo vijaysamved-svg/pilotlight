@@ -319,7 +319,7 @@ fn metadata_policies() {
     let mut p = Photo::new(PhotoId(1), Source::Demo { scene: 0 }, "a.jpg", "jpeg", 10, 10, "2026-09-30T00:00:00");
     p.meta.camera = "Synthetic X2".into();
     p.meta.copyright = "(c) Me".into();
-    p.meta.copyright_status = lightcraft_catalog::CopyrightStatus::Copyrighted;
+    p.meta.copyright_status = pilotlight_catalog::CopyrightStatus::Copyrighted;
     p.meta.usage_terms = "Editorial use only".into();
     p.meta.copyright_url = "https://example.com/rights".into();
     p.meta.shutter = "1/250".into();

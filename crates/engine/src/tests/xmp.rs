@@ -1931,7 +1931,7 @@ fn sidecar_capture_time_fills_in_when_the_file_has_none() {
 /// Management fields and read back on a fresh import.
 #[test]
 fn copyright_status_usage_terms_and_url_round_trip() {
-    use lightcraft_catalog::CopyrightStatus;
+    use pilotlight_catalog::CopyrightStatus;
     let src = temp_dir("rights-src");
     let lib = temp_dir("rights-lib");
     write_png(&src.join("a.png"), 1);

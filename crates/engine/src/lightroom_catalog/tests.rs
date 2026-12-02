@@ -324,7 +324,7 @@ fn a_content_duplicate_keeps_the_rights_metadata_and_capture_time_in_its_file() 
     let file_meta = pilotlight_catalog::Meta {
         camera: "Same Camera".into(),
         copyright: "© Jo Example".into(),
-        copyright_status: lightcraft_catalog::CopyrightStatus::Copyrighted,
+        copyright_status: pilotlight_catalog::CopyrightStatus::Copyrighted,
         usage_terms: "No reuse".into(),
         creator: "Jo Example".into(),
         ..Default::default()
