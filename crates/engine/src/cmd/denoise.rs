@@ -381,6 +381,11 @@ pub(crate) fn finish_downloads(s: &mut Session) {
 
 fn download(s: &mut Session, p: &Value) -> Result<Value> {
     const C: &str = "denoise.models.download";
+    if true {
+        // DeskPilot Studio: PilotLight works offline; denoise models are added from a file.
+        let _ = (&s, p);
+        return Err(bad(C, "PilotLight works offline: get the model file yourself, then add it from the file"));
+    }
     let id = str_param(p, "id").ok_or_else(|| bad(C, "missing `id`"))?;
     let dir = models_dir(s, C)?;
     let k = known::find(id).ok_or_else(|| bad(C, "PilotLight has no download for that model: get the file from its page, then add it"))?;
