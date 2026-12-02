@@ -1,0 +1,53 @@
+[package]
+name = "pilotlight-ui-egui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "PilotLight egui frontend (Lightroom-style UI); swappable — nothing below depends on it (L5)"
+
+[lints]
+workspace = true
+
+[dependencies]
+craft-ui = { workspace = true }
+craft-window = { workspace = true }
+pilotlight-geom = { workspace = true }
+pilotlight-meta = { workspace = true }
+pilotlight-color = { workspace = true }
+pilotlight-raster = { workspace = true }
+pilotlight-develop = { workspace = true }
+pilotlight-pipeline = { workspace = true }
+pilotlight-catalog = { workspace = true }
+web-time = { workspace = true }
+pilotlight-engine = { workspace = true }
+pilotlight-slideshow = { workspace = true }
+pilotlight-preview = { workspace = true }
+egui = { workspace = true }
+egui_extras = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+log = { workspace = true }
+
+[dev-dependencies]
+# tests record why they skip (`cargo xtask ci` lists the skips)
+pilotlight-testkit = { workspace = true }
+# The model-setup tests install and resume a real denoise model. Without this the engine's
+# `default_loader` is the "this build cannot run denoise models" stub when the package is tested
+# on its own (`cargo test -p pilotlight-ui-egui`); a workspace test only passed by feature
+# unification with the desktop app's default `denoise` feature.
+pilotlight-engine = { workspace = true, features = ["denoise"] }
+egui_kittest = { workspace = true, features = ["wgpu", "snapshot"] }
+pilotlight-denoise = { workspace = true, features = ["runtime"] }
+pilotlight-codecs = { workspace = true }
+pilotlight-faces = { workspace = true }
+pilotlight-merge = { workspace = true }
+# a device for the GPU-resident view test (`render.rs`)
+pollster = { workspace = true }
+
+[build-dependencies]
+serde_json = { workspace = true }
+toml = "1"
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+craft-update = { workspace = true }

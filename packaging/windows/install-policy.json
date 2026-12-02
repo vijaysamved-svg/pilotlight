@@ -1,0 +1,35 @@
+{
+  "id": "pilotlight",
+  "name": "PilotLight",
+  "upgradeCode": "229BB552-5EFD-479A-BA86-8CB6D926390C",
+  "sources": [
+    "pilotlight.wxs"
+  ],
+  "icon": "assets/app-icon/pilotlight.ico",
+  "localization": [],
+  "extensions": [
+    "UI",
+    "Util"
+  ],
+  "payloads": [
+    "FONT-LICENCES.txt",
+    "NOTICE",
+    "pilotlight-cli.exe",
+    "pilotlight.exe"
+  ],
+  "registry": [
+    [
+      "-1",
+      "Software\\Microsoft\\Windows\\CurrentVersion\\App Paths\\pilotlight.exe",
+      "",
+      "[#PilotlightExe]"
+    ],
+    [
+      "-1",
+      "Software\\PilotLight",
+      "InstallFolder",
+      "[INSTALLFOLDER]"
+    ]
+  ],
+  "mode": "dualScope"
+}

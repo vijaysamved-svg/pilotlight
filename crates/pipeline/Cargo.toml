@@ -1,0 +1,32 @@
+[package]
+name = "pilotlight-pipeline"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "PilotLight develop pipeline: scene-referred, float, resolution independent (CPU reference) (L2)"
+
+[lints]
+workspace = true
+
+[dependencies]
+craft-cms-profile = { workspace = true }
+craft-color = { workspace = true }
+craft-color-transform = { workspace = true }
+craft-develop = { workspace = true }
+craft-develop-model = { workspace = true }
+craft-geom = { workspace = true }
+pilotlight-geom = { workspace = true }
+pilotlight-color = { workspace = true }
+pilotlight-raster = { workspace = true }
+pilotlight-develop = { workspace = true }
+pilotlight-raw = { workspace = true }
+pilotlight-inpaint = { workspace = true }
+rayon = { workspace = true }
+serde = { workspace = true }
+
+[dev-dependencies]
+dhat = { workspace = true }
+pilotlight-scenes = { workspace = true }
+proptest = { workspace = true }
+craft-image-codecs = { workspace = true }
+serde_json = { workspace = true }
