@@ -386,6 +386,13 @@ const LAST: &[&str] = &["app.quit"];
 /// Registry entries that are reached another way: parameterized commands and the items of
 /// hand-built submenus are made by [`expanded`]; the others duplicate a dialog command.
 const HIDDEN: &[&str] = &[
+    // DeskPilot Studio: upstream web pages and community links are not in the menus.
+    "app.help",
+    "app.discord",
+    "app.website",
+    "app.github",
+    "app.deskpilot",
+    "app.feedback",
     "photo.rate",
     "photo.flag",
     "photo.pick",

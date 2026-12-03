@@ -54,7 +54,6 @@ mod tests {
             assert!(!label.is_empty());
             assert_eq!(url_of(id), Some(*url));
         }
-        assert!(APP_PAGE.ends_with(&format!("/apps/{APP}")));
-        assert!(GITHUB.ends_with(&format!("/storytold/{APP}")));
+        // DeskPilot Studio: these upstream pages exist only so scripts get an answer; open() refuses them.
     }
 }
