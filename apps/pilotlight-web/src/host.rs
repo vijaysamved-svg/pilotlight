@@ -79,14 +79,14 @@ impl Incoming {
     /// bytes or a `cmd` without an id (dropped, the page's other messages are none of our business).
     pub fn parse(raw: Raw) -> Option<Incoming> {
         match raw.kind.as_deref() {
-            Some("pilotlight:open") => {
+            Some("lightcraft:open") => {
                 if let Some(error) = raw.oversize.and_then(open_size_error) {
                     return Some(Incoming::Refused(error));
                 }
                 let name = raw.name.filter(|n| !n.trim().is_empty()).unwrap_or_else(|| DEFAULT_OPEN_NAME.to_string());
                 Some(Incoming::Open { name, bytes: raw.bytes? })
             }
-            Some("pilotlight:cmd") => {
+            Some("lightcraft:cmd") => {
                 let id = raw.id.filter(|i| !i.trim().is_empty())?;
                 Some(Incoming::Cmd { id, params: raw.params.filter(|p| !p.trim().is_empty()).unwrap_or_else(|| "{}".to_string()) })
             }
@@ -120,11 +120,11 @@ impl Outgoing {
     /// The message's fields, `type` first.
     pub fn fields(&self) -> Vec<(&'static str, Field)> {
         match self {
-            Outgoing::Ready => vec![("type", Field::Str("pilotlight:ready".into())), ("version", Field::Str(env!("CARGO_PKG_VERSION").into()))],
-            Outgoing::Failed(error) => vec![("type", Field::Str("pilotlight:failed".into())), ("error", Field::Str(error.clone()))],
-            Outgoing::Dirty(dirty) => vec![("type", Field::Str("pilotlight:dirty".into())), ("dirty", Field::Bool(*dirty))],
+            Outgoing::Ready => vec![("type", Field::Str("lightcraft:ready".into())), ("version", Field::Str(env!("CARGO_PKG_VERSION").into()))],
+            Outgoing::Failed(error) => vec![("type", Field::Str("lightcraft:failed".into())), ("error", Field::Str(error.clone()))],
+            Outgoing::Dirty(dirty) => vec![("type", Field::Str("lightcraft:dirty".into())), ("dirty", Field::Bool(*dirty))],
             Outgoing::Response { ok, value } => {
-                vec![("type", Field::Str("pilotlight:response".into())), ("ok", Field::Bool(*ok)), ("value", Field::Str(value.clone()))]
+                vec![("type", Field::Str("lightcraft:response".into())), ("ok", Field::Bool(*ok)), ("value", Field::Str(value.clone()))]
             }
         }
     }
@@ -343,7 +343,7 @@ mod bridge {
                 }
                 Transport::Page { canvas } => {
                     // non-bubbling events: the page dispatches on the canvas, the canvas listens
-                    for kind in ["pilotlight:open", "pilotlight:cmd"] {
+                    for kind in ["lightcraft:open", "lightcraft:cmd"] {
                         let incoming = self.incoming.clone();
                         let ctx = ctx.clone();
                         let event_type = kind.to_string();
@@ -404,7 +404,7 @@ mod bridge {
         }
 
         fn transfer(&self, name: &str, buffer: js_sys::ArrayBuffer) -> Result<(), String> {
-            self.transport.send("pilotlight:save", &[("name", name.into()), ("bytes", buffer.clone().into())], Some(&buffer))?;
+            self.transport.send("lightcraft:save", &[("name", name.into()), ("bytes", buffer.clone().into())], Some(&buffer))?;
             log::info!("handed {name} to the page");
             Ok(())
         }
@@ -485,7 +485,7 @@ mod tests {
 
     #[test]
     fn open_needs_bytes_and_names_a_nameless_photo() {
-        let mut m = raw("pilotlight:open");
+        let mut m = raw("lightcraft:open");
         assert_eq!(Incoming::parse(m.clone()), None, "no bytes, nothing to add");
         m.bytes = Some(vec![1, 2, 3]);
         assert_eq!(Incoming::parse(m.clone()), Some(Incoming::Open { name: DEFAULT_OPEN_NAME.into(), bytes: vec![1, 2, 3] }));
@@ -497,7 +497,7 @@ mod tests {
 
     #[test]
     fn cmd_needs_an_id_and_defaults_its_params() {
-        let mut m = raw("pilotlight:cmd");
+        let mut m = raw("lightcraft:cmd");
         assert_eq!(Incoming::parse(m.clone()), None);
         m.id = Some("library.info".into());
         assert_eq!(Incoming::parse(m.clone()), Some(Incoming::Cmd { id: "library.info".into(), params: "{}".into() }));
@@ -510,13 +510,13 @@ mod tests {
         let max = crate::backup::MAX_BYTES;
         assert!(open_size_error(max).is_none());
         assert!(open_size_error(max + 1).is_some_and(|e| e.contains("too large")));
-        let m = Raw { name: Some("big.tif".into()), oversize: Some(max + 1), ..raw("pilotlight:open") };
+        let m = Raw { name: Some("big.tif".into()), oversize: Some(max + 1), ..raw("lightcraft:open") };
         assert!(matches!(Incoming::parse(m), Some(Incoming::Refused(e)) if e.contains("too large")));
     }
 
     #[test]
     fn other_pages_messages_are_not_ours() {
-        for kind in ["pilotdeck:open", "pilotlight:save", "pilotlight:ready", ""] {
+        for kind in ["deckcraft:open", "lightcraft:save", "lightcraft:ready", ""] {
             let m = Raw { bytes: Some(vec![1]), id: Some("x".into()), ..raw(kind) };
             assert_eq!(Incoming::parse(m), None, "{kind:?}");
         }
@@ -526,10 +526,10 @@ mod tests {
     #[test]
     fn outgoing_messages_name_their_type_first() {
         let ready = Outgoing::Ready.fields();
-        assert_eq!(ready[0], ("type", Field::Str("pilotlight:ready".into())));
+        assert_eq!(ready[0], ("type", Field::Str("lightcraft:ready".into())));
         assert_eq!(ready[1].0, "version");
         assert_eq!(Outgoing::Failed("boom".into()).fields()[1], ("error", Field::Str("boom".into())));
-        assert_eq!(Outgoing::Dirty(true).fields(), vec![("type", Field::Str("pilotlight:dirty".into())), ("dirty", Field::Bool(true))]);
+        assert_eq!(Outgoing::Dirty(true).fields(), vec![("type", Field::Str("lightcraft:dirty".into())), ("dirty", Field::Bool(true))]);
         let r = Outgoing::Response { ok: false, value: "no such command".into() }.fields();
         assert_eq!(r[1], ("ok", Field::Bool(false)));
         assert_eq!(r[2], ("value", Field::Str("no such command".into())));
@@ -571,9 +571,9 @@ mod tests {
     /// A canvas event is named for its type; the detail does not have to repeat it.
     #[test]
     fn a_page_event_is_named_for_its_type() {
-        assert_eq!(incoming_kind(Some("pilotlight:open"), None).as_deref(), Some("pilotlight:open"));
-        assert_eq!(incoming_kind(Some("pilotlight:cmd"), Some("pilotlight:open".into())).as_deref(), Some("pilotlight:cmd"));
-        assert_eq!(incoming_kind(None, Some("pilotlight:open".into())).as_deref(), Some("pilotlight:open"));
+        assert_eq!(incoming_kind(Some("lightcraft:open"), None).as_deref(), Some("lightcraft:open"));
+        assert_eq!(incoming_kind(Some("lightcraft:cmd"), Some("lightcraft:open".into())).as_deref(), Some("lightcraft:cmd"));
+        assert_eq!(incoming_kind(None, Some("lightcraft:open".into())).as_deref(), Some("lightcraft:open"));
         assert_eq!(incoming_kind(None, None), None);
     }
 
