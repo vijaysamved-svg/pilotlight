@@ -3,6 +3,10 @@
 <h1 align="center">PilotLight</h1>
 <p align="center"><b>Photo library and RAW development: catalogue, develop, masks, HDR and panoramas.</b><br>Part of <b>DeskPilot Studio</b>, the one dashboard for every creative and office tool.</p>
 
+<p align="center"><img src="docs/deskpilot/screenshot.png" alt="PilotLight running on Windows" width="900"></p>
+
+*PilotLight built from this repository and running on Windows (our own screenshot).*
+
 ## What it is
 
 PilotLight is one of the engines of **DeskPilot Studio**. In the Studio it backs the **Photo (library, RAW)** editor: the Studio's
