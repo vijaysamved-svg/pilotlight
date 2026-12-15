@@ -388,7 +388,6 @@ const LAST: &[&str] = &["app.quit"];
 const HIDDEN: &[&str] = &[
     // DeskPilot Studio: upstream web pages and community links are not in the menus.
     "app.help",
-    "app.discord",
     "app.website",
     "app.github",
     "app.deskpilot",

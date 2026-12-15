@@ -1678,7 +1678,7 @@ fn ui_commands_12(app: &mut PilotlightApp, ctx: &egui::Context, id: &str, p: &Va
         "app.showInFinder" => show_in_finder(app),
         "app.showInFolders" => show_in_folders(app, p.get("id").and_then(Value::as_u64).map(pilotlight_catalog::PhotoId)),
         "app.openLogFolder" => open_log_folder(app),
-        "app.discord" | "app.website" | "app.github" | "app.deskpilot" | "app.help" | "app.feedback" => {
+        "app.website" | "app.github" | "app.deskpilot" | "app.help" | "app.feedback" => {
             let url = crate::links::url_of(id).unwrap_or(crate::links::WEBSITE);
             crate::links::open(app, url)
         }

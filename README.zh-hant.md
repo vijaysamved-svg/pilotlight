@@ -32,7 +32,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/storytold"><img alt="Join the DeskPilot community on Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
 </p>
 
 <p align="center">
@@ -49,9 +48,6 @@
   <sub><i>安瑟·亞當斯，《提頓山脈與蛇河》（1942）。公眾領域，美國國家檔案館。於 PilotLight 中顯影。</i></sub>
 </p>
 
-> [!NOTE]
-> **DeskPilot 是一個由各行各業的創作者組成的社群。** 數位藝術、生成藝術、音樂、
-> 遊戲 &mdash; 只要你在創作，你就是我們的一員。**[來 Discord 打聲招呼吧](https://github.com/storytold)。**
 
 <p align="center">
   <a href="#edit-like-you-mean-it">編輯</a> ·
@@ -520,7 +516,6 @@ egui 前端是一個可替換的 crate；它之下沒有任何東西知道 UI �
   `unsafe`，對任何來自輸入的資料都做受檢的索引存取，並且每一個當機修復都要附一個回歸測試。細節見
   [AGENTS.md](AGENTS.md#never-crash-outranks-feature-work)。
 
-有問題、想法，或是想先討論一個 bug？來 [Discord](https://github.com/storytold)。
 
 <br>
 
@@ -598,26 +593,6 @@ PilotLight 是 **DeskPilot apps** 之一：來自 [DeskPilot](https://github.com
 還有 [**DeskPilot**](https://github.com/storytold) 本身，我們為想要真正掌控創作的人打造的 AI 影像與影片工作室。
 
 <br>
-
-<p align="center">
-  <a href="https://github.com/storytold"><img alt="Join the DeskPilot community on Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
-</p>
-
-<h3 align="center">Come make things with us</h3>
-
-<p align="center">
-  我們的 Discord 是各種創作者聚集的地方：畫畫的人、拍照的人、做動畫的人、剪片子的人、
-  排版的人，還有仍在摸索自己喜歡做什麼的人。分享你在做的東西，
-  尋求幫助，告訴我們哪裡壞了，或者告訴我們你希望這些工具能做到什麼。
-  不管你用什麼媒材，也不管你做了多久，這裡都歡迎你。
-</p>
-
-<p align="center">
-  <a href="https://github.com/storytold"><b>discord.gg/deskpilot</b></a> ·
-  <a href="https://github.com/storytold">github.com/storytold</a> ·
-  <a href="https://github.com/storytold">The DeskPilot apps</a> ·
-  <a href="https://github.com/storytold/lightcraft">PilotLight</a>
-</p>
 
 <br>
 

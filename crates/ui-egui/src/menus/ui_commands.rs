@@ -273,7 +273,6 @@ pub const UI_COMMANDS: &[UiCommand] = &[
     ("app.whatsNew", "What's New", None, "Help"),
     ("dialog.cull", "Assisted Culling…", None, "Photo"),
     ("app.help", "PilotLight Help", Some("F1"), "Help"),
-    ("app.discord", "Join the DeskPilot Discord…", None, "Help"),
     ("app.feedback", "Send Feedback…", None, "Help"),
     ("app.website", "PilotLight Website", None, "Help"),
     ("app.github", "PilotLight on GitHub", None, "Help"),

@@ -32,7 +32,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/storytold"><img alt="Join the DeskPilot community on Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
 </p>
 
 <p align="center">
@@ -49,9 +48,6 @@
   <sub><i>安塞尔·亚当斯，《特顿山脉与蛇河》（1942）。公有领域，美国国家档案馆。在 PilotLight 中显影。</i></sub>
 </p>
 
-> [!NOTE]
-> **DeskPilot 是一个由形形色色的创作者组成的社区。** 数字艺术、生成艺术、音乐、游戏 &mdash;
-> 只要你在创作，你就是我们中的一员。**[来 Discord 打个招呼吧](https://github.com/storytold)。**
 
 <p align="center">
   <a href="#edit-like-you-mean-it">编辑</a> ·
@@ -490,7 +486,6 @@ egui 前端是一个可替换的 crate；它下面没有任何东西知道 UI �
   `unsafe`，对任何来自输入的数据都做受检索引，并且每个崩溃修复都带一个回归测试。细节见
   [AGENTS.md](AGENTS.md#never-crash-outranks-feature-work)。
 
-有问题、想法，或者想先讨论一个 bug？来 [Discord](https://github.com/storytold)。
 
 <br>
 
@@ -563,26 +558,6 @@ PilotLight 是 **DeskPilot apps** 之一：来自 [DeskPilot](https://github.com
 以及 [**DeskPilot**](https://github.com/storytold) 本身，我们为想要真正掌控力的创作者打造的 AI 图像与视频工作室。
 
 <br>
-
-<p align="center">
-  <a href="https://github.com/storytold"><img alt="Join the DeskPilot community on Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
-</p>
-
-<h3 align="center">Come make things with us</h3>
-
-<p align="center">
-  我们的 Discord 是各种创作者聚集的地方：画画的人、拍照的人、做动画的人、剪片子的人、
-  排版的人，还有仍在摸索自己喜欢做什么的人。分享你在做的东西，
-  寻求帮助，告诉我们哪里坏了，或者告诉我们你希望这些工具能做什么。
-  无论你用什么媒介，无论你做了多久，这里都欢迎你。
-</p>
-
-<p align="center">
-  <a href="https://github.com/storytold"><b>discord.gg/deskpilot</b></a> ·
-  <a href="https://github.com/storytold">github.com/storytold</a> ·
-  <a href="https://github.com/storytold">The DeskPilot apps</a> ·
-  <a href="https://github.com/storytold/lightcraft">PilotLight</a>
-</p>
 
 <br>
 

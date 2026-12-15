@@ -1,9 +1,7 @@
-//! Community and project links (Help menu, About dialog, top-bar Discord button).
+//! Project links (Help menu, About dialog). In DeskPilot Studio none of them opens.
 
 /// The app's id in DeskPilot URLs.
 pub const APP: &str = "pilotlight";
-/// The DeskPilot community Discord.
-pub const DISCORD: &str = "https://github.com/storytold";
 /// The DeskPilot website.
 pub const WEBSITE: &str = "https://github.com/storytold";
 /// This app's page on the DeskPilot website.
@@ -17,7 +15,6 @@ pub const HELP: &str = "https://github.com/storytold/lightcraft/tree/main/docs";
 
 pub const LINKS: &[(&str, &str, &str)] = &[
     ("app.help", "PilotLight Help", HELP),
-    ("app.discord", "Join the DeskPilot Discord…", DISCORD),
     ("app.website", "PilotLight Website", APP_PAGE),
     ("app.github", "PilotLight on GitHub", GITHUB),
     ("app.deskpilot", "DeskPilot Website", WEBSITE),
@@ -34,8 +31,8 @@ pub fn url_of(cmd: &str) -> Option<&'static str> {
 
 /// Open `url` in the user's browser (through the host's `open_url` service).
 pub fn open(app: &mut crate::PilotlightApp, url: &str) -> Result<serde_json::Value, String> {
-    if url.contains("github.com/storytold") || url.contains("discord") {
-        // DeskPilot Studio: upstream pages and community links never open.
+    if url.contains("github.com/storytold") {
+        // DeskPilot Studio: upstream pages never open.
         return Ok(serde_json::json!({ "url": "", "available": false }));
     }
     let open = app.services.open_url.as_mut().ok_or("can't open links here")?;

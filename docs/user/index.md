@@ -24,4 +24,4 @@ You import photos, sort them with ratings, flags and albums, and edit them witho
 
 ## Get help
 
-Ask in [Discord](https://github.com/storytold) or open an issue in the [issue tracker](https://github.com/storytold/lightcraft/issues). Say which system and camera you use, and your PilotLight version (**Help** > **About PilotLight**; on macOS, **PilotLight** > **About PilotLight**).
+Open an issue in the [issue tracker](https://github.com/storytold/lightcraft/issues). Say which system and camera you use, and your PilotLight version (**Help** > **About PilotLight**; on macOS, **PilotLight** > **About PilotLight**).

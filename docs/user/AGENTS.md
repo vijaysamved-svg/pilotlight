@@ -7,7 +7,7 @@ Renaming a file breaks links, so add the old path to `redirect_from` when you re
 
 ## Who reads this
 
-Artists and photographers using PilotLight, Discord mods answering them, and AI assistants looking
+Artists and photographers using PilotLight, and AI assistants looking
 things up for either. Write for a photographer, not a developer.
 
 ## Page rules
@@ -21,7 +21,7 @@ things up for either. Write for a photographer, not a developer.
 - Call the product "PilotLight", as the app, its downloads and github.com/storytold do.
 - Name UI labels exactly as the app shows them, in **bold**.
 - Troubleshooting pages: `## Symptoms`, `## Fix`, `## Why this happens` (optional),
-  `## Still stuck?` (link the issue tracker or Discord).
+  `## Still stuck?` (link the issue tracker).
 
 ## Frontmatter
 

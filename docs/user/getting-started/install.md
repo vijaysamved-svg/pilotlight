@@ -54,4 +54,4 @@ The release also has `pilotlight-web-<version>.zip`, a static site that runs Pil
 
 ## Still stuck?
 
-Ask in [Discord](https://github.com/storytold) or open an issue in the [issue tracker](https://github.com/storytold/lightcraft/issues).
+Open an issue in the [issue tracker](https://github.com/storytold/lightcraft/issues).

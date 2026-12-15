@@ -58,9 +58,6 @@ logos have been removed; nothing here is made, sponsored or endorsed by the ArtC
   <sub><i>Ansel Adams, "The Tetons and the Snake River" (1942). Public domain, U.S. National Archives. Developed in PilotLight.</i></sub>
 </p>
 
-> [!NOTE]
-> **DeskPilot is a community of artists from all walks of life.** Digital, generative, music,
-> games &mdash; if you make things, you're one of us. **[Come say hi on Discord](https://github.com/storytold).**
 
 <p align="center">
   <a href="#edit-like-you-mean-it">Editing</a> ·
@@ -573,7 +570,7 @@ Humans and agents follow the same rules, so read [AGENTS.md](AGENTS.md) first. T
   `unsafe` (outside `crates/sysmem` and `crates/wincolor`), checked indexing on anything derived from input, and a
   regression test with every crash fix. Details in [AGENTS.md](AGENTS.md) (rules 13 and 29).
 
-Questions, ideas or a bug you'd like to talk through first? Bring them to [Discord](https://github.com/storytold).
+
 
 <br>
 
@@ -670,26 +667,6 @@ stand on its own.
 And [**DeskPilot**](https://github.com/storytold) itself, our AI image and video studio for artists who want real control.
 
 <br>
-
-<p align="center">
-  <a href="https://github.com/storytold"></a>
-</p>
-
-<h3 align="center">Come make things with us</h3>
-
-<p align="center">
-  Our Discord is where artists of every kind hang out: people who paint, shoot, draw, cut film,
-  set type, and people still figuring out what they like to make. Share what you're working on,
-  ask for help, tell us what's broken, or tell us what you wish these tools could do.
-  Whatever your medium and however long you've been at it, you're welcome here.
-</p>
-
-<p align="center">
-  <a href="https://github.com/storytold"><b>discord.gg/deskpilot</b></a> ·
-  <a href="https://github.com/storytold">github.com/storytold</a> ·
-  <a href="https://github.com/storytold">The DeskPilot apps</a> ·
-  <a href="https://github.com/storytold/lightcraft">PilotLight</a>
-</p>
 
 <br>
 
