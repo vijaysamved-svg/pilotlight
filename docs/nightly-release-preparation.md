@@ -8,7 +8,7 @@ v3 policy; its `producer_workflow_id` is the registration ID of `nightly.yml` on
 (`430015151`), read with:
 
 ```bash
-gh api repos/storytold/pilotlight/actions/workflows/nightly.yml --jq .id
+gh api repos/vijaysamved-svg/pilotlight/actions/workflows/nightly.yml --jq .id
 ```
 
 The callers pass no platform secrets. The unsigned reusable caller's maximum OIDC/attestation
@@ -69,8 +69,8 @@ Read on 2026-11-24; re-read anything that may have moved before `nightly-signer`
 
 | Field | Value | Source |
 |---|---|---|
-| `repository_id` | `1398185212` | `gh api repos/storytold/pilotlight --jq .id` |
-| `producer_workflow_id` | `430015151` | `gh api repos/storytold/pilotlight/actions/workflows/nightly.yml --jq .id` (path `.github/workflows/nightly.yml`, state `active`) |
+| `repository_id` | `1398185212` | `gh api repos/vijaysamved-svg/pilotlight --jq .id` |
+| `producer_workflow_id` | `430015151` | `gh api repos/vijaysamved-svg/pilotlight/actions/workflows/nightly.yml --jq .id` (path `.github/workflows/nightly.yml`, state `active`) |
 | `producer_tooling_revision`, `signer_tooling_revision`, `producer_workflow_ref` | `be00e5cc…` (craft-common-actions exact-analysis admission, #371 after #370 and #369, following #364) | The callers' pin |
 | `release_branch` | `nightly-signer` | The shared validator allows `release` or `nightly-signer`; the signer guard and the dispatcher name the same ref |
 | `manual_actors` / `automatic_signer_actors` | the five release managers / `[]` | release-managers team (id 19837241); equals the producer caller's `manual-actors` |

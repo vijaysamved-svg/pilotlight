@@ -14,7 +14,7 @@ section: graphics
 priority: optional
 maintainer: ${PILOTLIGHT_MAINTAINER}
 vendor: Learning Machines LLC
-homepage: https://github.com/storytold/lightcraft
+homepage: https://github.com/vijaysamved-svg/pilotlight
 license: MIT OR Apache-2.0
 description: |-
   Open-source, native photo library and raw developer that works the way

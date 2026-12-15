@@ -1,5 +1,5 @@
 // Frozen application writer, test-only parity oracle.
-// Source: storytold/pilotlight main 2dcb258ba40738230a07484a95eb27dc84ed66fe.
+// Source: vijaysamved-svg/pilotlight main 2dcb258ba40738230a07484a95eb27dc84ed66fe.
 // Original DNG writer: Brandon Thomas (05450c79); lossy/rendered paths:
 // Andrew Frahn (cc3eb1c8, a1d7c488), with subsequent fixes preserved verbatim.
 //! Writing DNG files from a [`RawImage`] (uncompressed or lossless-JPEG tiles), used for DNG export and for

@@ -10,8 +10,8 @@
 
     <Icon Id="PilotlightIcon.ico" SourceFile="$(var.IconPath)" />
     <Property Id="ARPPRODUCTICON" Value="PilotlightIcon.ico" />
-    <Property Id="ARPURLINFOABOUT" Value="https://github.com/storytold/lightcraft" />
-    <Property Id="ARPURLUPDATEINFO" Value="https://github.com/storytold/lightcraft" />
+    <Property Id="ARPURLINFOABOUT" Value="https://github.com/vijaysamved-svg/pilotlight" />
+    <Property Id="ARPURLUPDATEINFO" Value="https://github.com/vijaysamved-svg/pilotlight" />
     <Property Id="ARPHELPLINK" Value="https://github.com/storytold" />
 
     <StandardDirectory Id="ProgramFiles6432Folder">

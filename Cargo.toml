@@ -7,7 +7,7 @@ version = "0.22.0"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 rust-version = "1.95"
-repository = "https://github.com/storytold/lightcraft"
+repository = "https://github.com/vijaysamved-svg/pilotlight"
 
 [workspace.dependencies]
 craft-cms-profile = { package = "craft-cms", git = "https://github.com/vijaysamved-svg/pilot-libs", rev = "b7bf69d4658b9770ec785c93da60e90ab1cc3e1b" }

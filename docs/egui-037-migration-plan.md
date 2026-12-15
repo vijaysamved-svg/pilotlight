@@ -85,7 +85,7 @@ No push, pull request, release, tag, comment or other publication is authorized.
 or new pull request needs explicit human approval of the exact content and the validation results
 first.
 
-This plan covers only `storytold/pilotlight` at
+This plan covers only `vijaysamved-svg/pilotlight` at
 `23e181283cb448205d865e8cd288b56afe987986` (branch `codex/egui-037-plan-20261022` in the assigned
 checkout). It does not migrate the egui fork, winit, craft-libs or a sibling app; those are separate
 plans, separate review units and separate publication gates.
@@ -1296,7 +1296,7 @@ and deliverables are saved.
 
 The user clarified that reviewed plans remain local and implementation proceeds before publication. The earlier requirement to publish/land this plan first is superseded; pushes and PR publication still require explicit approval.
 
-Canonical `storytold/pilotlight` `main` now resolves to `d5e639b3d1ad079c39a924c1b65d0a96ee2134ac`. The owned checkout was fast-forwarded to this revision. Earlier baseline SHAs and line anchors above are retained as historical review evidence; use this new revision and its exact lockfile for current-main integration and paired measurements. The original refs remain reachable.
+Canonical `vijaysamved-svg/pilotlight` `main` now resolves to `d5e639b3d1ad079c39a924c1b65d0a96ee2134ac`. The owned checkout was fast-forwarded to this revision. Earlier baseline SHAs and line anchors above are retained as historical review evidence; use this new revision and its exact lockfile for current-main integration and paired measurements. The original refs remain reachable.
 
 No migration API redesign required by this delta; preserve the merged packaging, test and chrono changes where present.
 

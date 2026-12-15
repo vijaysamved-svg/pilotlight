@@ -442,16 +442,16 @@ env_logger 风格的指令，例如 `RUST_LOG=debug` 或 `RUST_LOG=warn,pilotlig
 文字有字形）：
 
 ```sh
-nix run github:storytold/pilotlight                    # 桌面应用
-nix build github:storytold/pilotlight                  # → ./result/bin/{pilotlight,pilotlight-cli}
-nix develop github:storytold/pilotlight                # rust 工具链 + 原生依赖 + 字体
+nix run github:vijaysamved-svg/pilotlight                    # 桌面应用
+nix build github:vijaysamved-svg/pilotlight                  # → ./result/bin/{pilotlight,pilotlight-cli}
+nix develop github:vijaysamved-svg/pilotlight                # rust 工具链 + 原生依赖 + 字体
 ```
 
 在 flake 配置中（NixOS、home-manager、nix-darwin）：
 
 ```nix
 # flake.nix
-inputs.pilotlight.url = "github:storytold/pilotlight";
+inputs.pilotlight.url = "github:vijaysamved-svg/pilotlight";
 # 可选：使用你自己的 nixpkgs，而不是 PilotLight 锁定的那个
 # inputs.pilotlight.inputs.nixpkgs.follows = "nixpkgs";
 
@@ -552,13 +552,13 @@ PilotLight 是 **DeskPilot apps** 之一：来自 [DeskPilot](https://github.com
 
 | | 应用 | 用途 | 代码 | 了解更多 |
 |:-:|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/storytold/pilotphoto/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotphoto.png" alt="" width="32" height="32"> | **PilotPhoto** | 图像编辑：图层、蒙版、文字和真正的 PSD 文件 | [GitHub](https://github.com/storytold/photocraft) | [网站](https://github.com/storytold/photocraft) |
-| <img src="https://raw.githubusercontent.com/storytold/pilotvector/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotvector.png" alt="" width="32" height="32"> | **PilotVector** | 矢量插画 | [GitHub](https://github.com/storytold/vectorcraft) | [网站](https://github.com/storytold/vectorcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/pilotfilm/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotfilm.png" alt="" width="32" height="32"> | **PilotFilm** | 视频剪辑、调色与声音 | [GitHub](https://github.com/storytold/filmcraft) | [网站](https://github.com/storytold/filmcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/pilotlight/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotlight.png" alt="" width="32" height="32"> | **PilotLight** | **照片图库与 raw 显影 · 你在这里** | [GitHub](https://github.com/storytold/lightcraft) | [网站](https://github.com/storytold/lightcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/pilotpdf/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotpdf.png" alt="" width="32" height="32"> | **PilotPDF** | 阅读、整理和保护 PDF | [GitHub](https://github.com/storytold/pdfcraft) | [网站](https://github.com/storytold/pdfcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/pilotfx/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotfx.png" alt="" width="32" height="32"> | **PilotFX** | 动态图形与视觉特效 | [GitHub](https://github.com/storytold/effectcraft) | [网站](https://github.com/storytold/effectcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/pilotdesign/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotdesign.png" alt="" width="32" height="32"> | **PilotDesign** | 页面排版与出版 | [GitHub](https://github.com/storytold/designcraft) | [网站](https://github.com/storytold/designcraft) |
+| <img src="https://raw.githubusercontent.com/vijaysamved-svg/pilotphoto/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotphoto.png" alt="" width="32" height="32"> | **PilotPhoto** | 图像编辑：图层、蒙版、文字和真正的 PSD 文件 | [GitHub](https://github.com/storytold/photocraft) | [网站](https://github.com/storytold/photocraft) |
+| <img src="https://raw.githubusercontent.com/vijaysamved-svg/pilotvector/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotvector.png" alt="" width="32" height="32"> | **PilotVector** | 矢量插画 | [GitHub](https://github.com/storytold/vectorcraft) | [网站](https://github.com/storytold/vectorcraft) |
+| <img src="https://raw.githubusercontent.com/vijaysamved-svg/pilotfilm/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotfilm.png" alt="" width="32" height="32"> | **PilotFilm** | 视频剪辑、调色与声音 | [GitHub](https://github.com/storytold/filmcraft) | [网站](https://github.com/storytold/filmcraft) |
+| <img src="https://raw.githubusercontent.com/vijaysamved-svg/pilotlight/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotlight.png" alt="" width="32" height="32"> | **PilotLight** | **照片图库与 raw 显影 · 你在这里** | [GitHub](https://github.com/storytold/lightcraft) | [网站](https://github.com/storytold/lightcraft) |
+| <img src="https://raw.githubusercontent.com/vijaysamved-svg/pilotpdf/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotpdf.png" alt="" width="32" height="32"> | **PilotPDF** | 阅读、整理和保护 PDF | [GitHub](https://github.com/storytold/pdfcraft) | [网站](https://github.com/storytold/pdfcraft) |
+| <img src="https://raw.githubusercontent.com/vijaysamved-svg/pilotfx/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotfx.png" alt="" width="32" height="32"> | **PilotFX** | 动态图形与视觉特效 | [GitHub](https://github.com/storytold/effectcraft) | [网站](https://github.com/storytold/effectcraft) |
+| <img src="https://raw.githubusercontent.com/vijaysamved-svg/pilotdesign/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotdesign.png" alt="" width="32" height="32"> | **PilotDesign** | 页面排版与出版 | [GitHub](https://github.com/storytold/designcraft) | [网站](https://github.com/storytold/designcraft) |
 
 以及 [**DeskPilot**](https://github.com/storytold) 本身，我们为想要真正掌控力的创作者打造的 AI 图像与视频工作室。
 
@@ -613,4 +613,4 @@ DeskPilot 团队的商标，不在本许可范围内。它们只能在未修改�
 
 ## Star history
 
-[![Star History Chart](https://api.star-history.com/svg?repos=storytold/pilotlight&type=Date&legend=top-left)](https://www.star-history.com/?repos=storytold%2Fpilotlight&type=date&legend=top-left)
+[![Star History Chart](https://api.star-history.com/svg?repos=vijaysamved-svg/pilotlight&type=Date&legend=top-left)](https://www.star-history.com/?repos=storytold%2Fpilotlight&type=date&legend=top-left)

@@ -18,10 +18,10 @@
   <launchable type="desktop-id">com.deskpilot.pilotlight.desktop</launchable>
   <icon type="stock">com.deskpilot.pilotlight</icon>
   <!-- Only url types known to appstream 0.15 (Ubuntu 22.04, where CI validates): no vcs-browser. -->
-  <url type="homepage">https://github.com/storytold/lightcraft</url>
-  <url type="bugtracker">https://github.com/storytold/lightcraft/issues</url>
-  <url type="help">https://github.com/storytold/lightcraft</url>
-  <url type="contact">https://github.com/storytold</url>
+  <url type="homepage">https://github.com/vijaysamved-svg/pilotlight</url>
+  <url type="bugtracker">https://github.com/vijaysamved-svg/pilotlight/issues</url>
+  <url type="help">https://github.com/vijaysamved-svg/pilotlight</url>
+  <url type="contact">https://github.com/vijaysamved-svg</url>
   <categories>
     <category>Graphics</category>
     <category>RasterGraphics</category>
@@ -36,7 +36,7 @@
   <screenshots>
     <screenshot type="default">
       <caption>Photo editing with The Tetons and the Snake River by Ansel Adams</caption>
-      <image type="source">https://raw.githubusercontent.com/storytold/pilotlight/3b4279fc2485bb51847c0071a1b3c514aa0f98f4/docs/images/hero-tetons.jpg</image>
+      <image type="source">https://raw.githubusercontent.com/vijaysamved-svg/pilotlight/3b4279fc2485bb51847c0071a1b3c514aa0f98f4/docs/images/hero-tetons.jpg</image>
     </screenshot>
   </screenshots>
   <branding>

@@ -468,9 +468,9 @@ env_logger 風格的指令，例如 `RUST_LOG=debug` 或 `RUST_LOG=warn,pilotlig
 文字有字形）：
 
 ```sh
-nix run github:storytold/pilotlight                    # 桌面應用程式
-nix build github:storytold/pilotlight                  # → ./result/bin/{pilotlight,pilotlight-cli}
-nix develop github:storytold/pilotlight                # rust 工具鏈 + 原生相依套件 + 字型
+nix run github:vijaysamved-svg/pilotlight                    # 桌面應用程式
+nix build github:vijaysamved-svg/pilotlight                  # → ./result/bin/{pilotlight,pilotlight-cli}
+nix develop github:vijaysamved-svg/pilotlight                # rust 工具鏈 + 原生相依套件 + 字型
 ```
 
 在 NixOS 上，請從 `nix develop` 執行 `cargo` 建置：在它之外，應用程式找不到 `libvulkan.so.1`，
@@ -481,7 +481,7 @@ nix develop github:storytold/pilotlight                # rust 工具鏈 + 原生
 
 ```nix
 # flake.nix
-inputs.pilotlight.url = "github:storytold/pilotlight";
+inputs.pilotlight.url = "github:vijaysamved-svg/pilotlight";
 # 選用：使用你自己的 nixpkgs，而不是 PilotLight 鎖定的那個
 # inputs.pilotlight.inputs.nixpkgs.follows = "nixpkgs";
 
@@ -587,13 +587,13 @@ PilotLight 是 **DeskPilot apps** 之一：來自 [DeskPilot](https://github.com
 
 | | 應用程式 | 用途 | 程式碼 | 了解更多 |
 |:-:|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/storytold/pilotphoto/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotphoto.png" alt="" width="32" height="32"> | **PilotPhoto** | 影像編輯：圖層、遮色片、文字和真正的 PSD 檔案 | [GitHub](https://github.com/storytold/photocraft) | [網站](https://github.com/storytold/photocraft) |
-| <img src="https://raw.githubusercontent.com/storytold/pilotvector/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotvector.png" alt="" width="32" height="32"> | **PilotVector** | 向量插畫 | [GitHub](https://github.com/storytold/vectorcraft) | [網站](https://github.com/storytold/vectorcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/pilotfilm/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotfilm.png" alt="" width="32" height="32"> | **PilotFilm** | 影片剪輯、調色與聲音 | [GitHub](https://github.com/storytold/filmcraft) | [網站](https://github.com/storytold/filmcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/pilotlight/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotlight.png" alt="" width="32" height="32"> | **PilotLight** | **照片庫與 raw 顯影 · 你現在在這裡** | [GitHub](https://github.com/storytold/lightcraft) | [網站](https://github.com/storytold/lightcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/pilotpdf/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotpdf.png" alt="" width="32" height="32"> | **PilotPDF** | 閱讀、整理與保護 PDF | [GitHub](https://github.com/storytold/pdfcraft) | [網站](https://github.com/storytold/pdfcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/pilotfx/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotfx.png" alt="" width="32" height="32"> | **PilotFX** | 動態圖形與視覺特效 | [GitHub](https://github.com/storytold/effectcraft) | [網站](https://github.com/storytold/effectcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/pilotdesign/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotdesign.png" alt="" width="32" height="32"> | **PilotDesign** | 版面編排與出版 | [GitHub](https://github.com/storytold/designcraft) | [網站](https://github.com/storytold/designcraft) |
+| <img src="https://raw.githubusercontent.com/vijaysamved-svg/pilotphoto/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotphoto.png" alt="" width="32" height="32"> | **PilotPhoto** | 影像編輯：圖層、遮色片、文字和真正的 PSD 檔案 | [GitHub](https://github.com/storytold/photocraft) | [網站](https://github.com/storytold/photocraft) |
+| <img src="https://raw.githubusercontent.com/vijaysamved-svg/pilotvector/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotvector.png" alt="" width="32" height="32"> | **PilotVector** | 向量插畫 | [GitHub](https://github.com/storytold/vectorcraft) | [網站](https://github.com/storytold/vectorcraft) |
+| <img src="https://raw.githubusercontent.com/vijaysamved-svg/pilotfilm/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotfilm.png" alt="" width="32" height="32"> | **PilotFilm** | 影片剪輯、調色與聲音 | [GitHub](https://github.com/storytold/filmcraft) | [網站](https://github.com/storytold/filmcraft) |
+| <img src="https://raw.githubusercontent.com/vijaysamved-svg/pilotlight/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotlight.png" alt="" width="32" height="32"> | **PilotLight** | **照片庫與 raw 顯影 · 你現在在這裡** | [GitHub](https://github.com/storytold/lightcraft) | [網站](https://github.com/storytold/lightcraft) |
+| <img src="https://raw.githubusercontent.com/vijaysamved-svg/pilotpdf/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotpdf.png" alt="" width="32" height="32"> | **PilotPDF** | 閱讀、整理與保護 PDF | [GitHub](https://github.com/storytold/pdfcraft) | [網站](https://github.com/storytold/pdfcraft) |
+| <img src="https://raw.githubusercontent.com/vijaysamved-svg/pilotfx/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotfx.png" alt="" width="32" height="32"> | **PilotFX** | 動態圖形與視覺特效 | [GitHub](https://github.com/storytold/effectcraft) | [網站](https://github.com/storytold/effectcraft) |
+| <img src="https://raw.githubusercontent.com/vijaysamved-svg/pilotdesign/main/assets/app-icon/hicolor/64x64/apps/com.deskpilot.pilotdesign.png" alt="" width="32" height="32"> | **PilotDesign** | 版面編排與出版 | [GitHub](https://github.com/storytold/designcraft) | [網站](https://github.com/storytold/designcraft) |
 
 還有 [**DeskPilot**](https://github.com/storytold) 本身，我們為想要真正掌控創作的人打造的 AI 影像與影片工作室。
 
@@ -650,6 +650,6 @@ DeskPilot 團隊的商標，不在本授權範圍內。它們只能以未經修�
 
 ## Star history
 
-[![Star History Chart](https://api.star-history.com/svg?repos=storytold/pilotlight&type=Date&legend=top-left)](https://www.star-history.com/?repos=storytold%2Fpilotlight&type=date&legend=top-left)
+[![Star History Chart](https://api.star-history.com/svg?repos=vijaysamved-svg/pilotlight&type=Date&legend=top-left)](https://www.star-history.com/?repos=storytold%2Fpilotlight&type=date&legend=top-left)
 
 照片庫、工具與預設集面板可以重新分組、拆分、浮動於應用程式視窗內、關閉與重新開啟。工具面板會保留目前的編輯／裁切／遮色片模式；照片檢視區與底片顯示窗格則維持在一起。拖曳面板標題到某個目標邊緣或另一個標題上即可調整。右鍵選單提供「浮動面板」、「移至群組」與「關閉面板」。既有的面板切換按鈕會在上次儲存的位置重新開啟面板；「重設面板配置」則會還原應用程式的版面配置。浮動面板會保持在目前的應用程式視窗之內。
