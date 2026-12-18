@@ -1992,7 +1992,7 @@ dependencies = [
 [[package]]
 name = "ecolor"
 version = "0.37.0"
-source = "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
+source = "git+https://github.com/vijaysamved-svg/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
 dependencies = [
  "bytemuck",
  "emath",
@@ -2025,7 +2025,7 @@ dependencies = [
 [[package]]
 name = "eframe"
 version = "0.37.0"
-source = "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
+source = "git+https://github.com/vijaysamved-svg/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
 dependencies = [
  "ahash",
  "bytemuck",
@@ -2061,7 +2061,7 @@ dependencies = [
 [[package]]
 name = "egui"
 version = "0.37.0"
-source = "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
+source = "git+https://github.com/vijaysamved-svg/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
 dependencies = [
  "accesskit",
  "ahash",
@@ -2080,7 +2080,7 @@ dependencies = [
 [[package]]
 name = "egui-wgpu"
 version = "0.37.0"
-source = "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
+source = "git+https://github.com/vijaysamved-svg/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
 dependencies = [
  "ahash",
  "bytemuck",
@@ -2099,7 +2099,7 @@ dependencies = [
 [[package]]
 name = "egui-winit"
 version = "0.37.0"
-source = "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
+source = "git+https://github.com/vijaysamved-svg/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
 dependencies = [
  "accesskit_winit",
  "arboard",
@@ -2124,7 +2124,7 @@ dependencies = [
 [[package]]
 name = "egui_extras"
 version = "0.37.0"
-source = "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
+source = "git+https://github.com/vijaysamved-svg/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
 dependencies = [
  "ahash",
  "egui",
@@ -2137,7 +2137,7 @@ dependencies = [
 [[package]]
 name = "egui_glow"
 version = "0.37.0"
-source = "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
+source = "git+https://github.com/vijaysamved-svg/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
 dependencies = [
  "bytemuck",
  "egui",
@@ -2150,7 +2150,7 @@ dependencies = [
 [[package]]
 name = "egui_kittest"
 version = "0.37.0"
-source = "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
+source = "git+https://github.com/vijaysamved-svg/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
 dependencies = [
  "dify",
  "eframe",
@@ -2197,7 +2197,7 @@ dependencies = [
 [[package]]
 name = "emath"
 version = "0.37.0"
-source = "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
+source = "git+https://github.com/vijaysamved-svg/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
 dependencies = [
  "bytemuck",
 ]
@@ -2278,7 +2278,7 @@ dependencies = [
 [[package]]
 name = "epaint"
 version = "0.37.0"
-source = "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
+source = "git+https://github.com/vijaysamved-svg/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
 dependencies = [
  "ahash",
  "bytemuck",
@@ -2304,7 +2304,7 @@ dependencies = [
 [[package]]
 name = "epaint_default_fonts"
 version = "0.37.0"
-source = "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
+source = "git+https://github.com/vijaysamved-svg/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
 
 [[package]]
 name = "equator"
@@ -4019,530 +4019,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "pilotlight"
-version = "0.22.0"
-dependencies = [
- "chrono",
- "craft-nightly",
- "craft-update",
- "eframe",
- "egui",
- "pilotlight-codecs",
- "pilotlight-engine",
- "pilotlight-raster",
- "pilotlight-sysmem",
- "pilotlight-testkit",
- "pilotlight-ui-egui",
- "pilotlight-wincolor",
- "log",
- "muda",
- "objc2 0.6.5",
- "objc2-app-kit 0.3.2",
- "objc2-foundation 0.3.2",
- "pollster 1.0.1",
- "raw-window-handle",
- "rfd",
- "serde_json",
- "thiserror 2.0.21",
- "winit",
- "winresource",
- "winsafe",
- "zbus",
-]
-
-[[package]]
-name = "pilotlight-catalog"
-version = "0.22.0"
-dependencies = [
- "chrono",
- "crc32fast",
- "dhat",
- "pilotlight-develop",
- "pilotlight-geom",
- "pilotlight-meta",
- "pilotlight-raw",
- "pilotlight-testkit",
- "log",
- "proptest",
- "serde",
- "serde_json",
- "thiserror 2.0.21",
- "web-time",
- "winapi-util",
-]
-
-[[package]]
-name = "pilotlight-cli"
-version = "0.22.0"
-dependencies = [
- "dhat",
- "pilotlight-codecs",
- "pilotlight-denoise",
- "pilotlight-engine",
- "pilotlight-mcp",
- "pilotlight-merge",
- "pilotlight-raster",
- "pilotlight-sysmem",
- "pilotlight-testkit",
- "pilotlight-ui-egui",
- "serde_json",
-]
-
-[[package]]
-name = "pilotlight-codecs"
-version = "0.22.0"
-dependencies = [
- "bytemuck",
- "craft-cms",
- "craft-gainmap",
- "craft-gif",
- "craft-heif",
- "craft-image-codecs",
- "craft-jpeg",
- "craft-jxl",
- "craft-media",
- "craft-metadata",
- "craft-psd",
- "craft-sniff",
- "craft-tiff",
- "craft-video",
- "dhat",
- "jpeg-encoder 0.7.1",
- "pilotlight-color",
- "pilotlight-geom",
- "pilotlight-raster",
- "pilotlight-testkit",
- "proptest",
- "rayon",
- "serde",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "pilotlight-color"
-version = "0.22.0"
-dependencies = [
- "craft-color-transform",
- "pilotlight-geom",
- "proptest",
- "serde",
-]
-
-[[package]]
-name = "pilotlight-denoise"
-version = "0.22.0"
-dependencies = [
- "faer-core",
- "pilotlight-denoise-core",
- "pilotlight-raster",
- "miniz_oxide 0.9.1",
- "proptest",
- "rayon",
- "serde",
- "serde_json",
- "sha2",
- "thiserror 2.0.21",
- "web-time",
-]
-
-[[package]]
-name = "pilotlight-denoise-core"
-version = "0.22.0"
-dependencies = [
- "dhat",
- "pilotlight-raster",
- "miniz_oxide 0.9.1",
- "proptest",
- "rayon",
- "serde",
- "serde_json",
- "sha2",
- "thiserror 2.0.21",
- "web-time",
-]
-
-[[package]]
-name = "pilotlight-develop"
-version = "0.22.0"
-dependencies = [
- "craft-mime",
- "pilotlight-color",
- "pilotlight-geom",
- "miniz_oxide 0.9.1",
- "proptest",
- "serde",
- "serde_json",
-]
-
-[[package]]
-name = "pilotlight-engine"
-version = "0.22.0"
-dependencies = [
- "ab_glyph",
- "chrono",
- "craft-docpath",
- "craft-heif",
- "craft-jxl",
- "craft-mime",
- "craft-pdf",
- "craft-plist",
- "craft-sqlite",
- "craft-tiff",
- "craft-zip",
- "crc32fast",
- "fs4",
- "harfrust 0.13.3",
- "jiff",
- "libc",
- "pilotlight-catalog",
- "pilotlight-codecs",
- "pilotlight-color",
- "pilotlight-denoise",
- "pilotlight-denoise-core",
- "pilotlight-develop",
- "pilotlight-faces",
- "pilotlight-fetch",
- "pilotlight-geocode",
- "pilotlight-geom",
- "pilotlight-gpu",
- "pilotlight-lensdb",
- "pilotlight-merge",
- "pilotlight-meta",
- "pilotlight-pipeline",
- "pilotlight-preview",
- "pilotlight-raster",
- "pilotlight-raw",
- "pilotlight-scenes",
- "pilotlight-segment",
- "pilotlight-slideshow",
- "pilotlight-testkit",
- "log",
- "miniz_oxide 0.9.1",
- "rayon",
- "serde",
- "serde_json",
- "thiserror 2.0.21",
- "unicode-normalization",
- "unicode-segmentation",
- "web-time",
-]
-
-[[package]]
-name = "pilotlight-faces"
-version = "0.22.0"
-dependencies = [
- "pilotlight-testkit",
- "matrixmultiply",
- "ndarray",
- "proptest",
- "serde",
- "serde_json",
- "sha2",
- "thiserror 2.0.21",
- "web-time",
-]
-
-[[package]]
-name = "pilotlight-fetch"
-version = "0.22.0"
-dependencies = [
- "craft-http-url",
- "log",
- "rustls",
- "rustls-rustcrypto",
- "sha2",
- "webpki-roots",
-]
-
-[[package]]
-name = "pilotlight-film"
-version = "0.22.0"
-dependencies = [
- "libm",
-]
-
-[[package]]
-name = "pilotlight-geocode"
-version = "0.22.0"
-dependencies = [
- "craft-zip",
- "serde",
-]
-
-[[package]]
-name = "pilotlight-geom"
-version = "0.22.0"
-dependencies = [
- "proptest",
- "serde",
-]
-
-[[package]]
-name = "pilotlight-gpu"
-version = "0.22.0"
-dependencies = [
- "bytemuck",
- "candle-core",
- "pilotlight-color",
- "pilotlight-denoise",
- "pilotlight-develop",
- "pilotlight-faces",
- "pilotlight-geom",
- "pilotlight-pipeline",
- "pilotlight-raster",
- "pilotlight-raw",
- "pilotlight-scenes",
- "pilotlight-segment",
- "pilotlight-testkit",
- "log",
- "pollster 1.0.1",
- "wgpu",
-]
-
-[[package]]
-name = "pilotlight-inpaint"
-version = "0.22.0"
-dependencies = [
- "craft-develop",
- "rayon",
-]
-
-[[package]]
-name = "pilotlight-lensdb"
-version = "0.22.0"
-dependencies = [
- "craft-xml",
- "pilotlight-develop",
- "pilotlight-geom",
-]
-
-[[package]]
-name = "pilotlight-mcp"
-version = "0.22.0"
-dependencies = [
- "craft-mime",
- "pilotlight-codecs",
- "pilotlight-engine",
- "pilotlight-raster",
- "log",
- "serde_json",
-]
-
-[[package]]
-name = "pilotlight-merge"
-version = "0.22.0"
-dependencies = [
- "pilotlight-codecs",
- "pilotlight-color",
- "pilotlight-geom",
- "pilotlight-meta",
- "pilotlight-raster",
- "pilotlight-raw",
- "pilotlight-scenes",
- "log",
- "rayon",
- "serde",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "pilotlight-meta"
-version = "0.22.0"
-dependencies = [
- "chrono",
- "craft-heif",
- "craft-metadata",
- "craft-psd",
- "craft-raw",
- "craft-tiff",
- "pilotlight-geom",
- "proptest",
- "serde",
- "serde_json",
-]
-
-[[package]]
-name = "pilotlight-pipeline"
-version = "0.22.0"
-dependencies = [
- "craft-cms",
- "craft-color",
- "craft-color-transform",
- "craft-develop",
- "craft-develop-model",
- "craft-geom",
- "craft-image-codecs",
- "dhat",
- "pilotlight-color",
- "pilotlight-develop",
- "pilotlight-geom",
- "pilotlight-inpaint",
- "pilotlight-raster",
- "pilotlight-raw",
- "pilotlight-scenes",
- "proptest",
- "rayon",
- "serde",
- "serde_json",
-]
-
-[[package]]
-name = "pilotlight-preview"
-version = "0.22.0"
-dependencies = [
- "craft-image-codecs",
- "pilotlight-raster",
- "log",
- "siphasher",
-]
-
-[[package]]
-name = "pilotlight-raster"
-version = "0.22.0"
-dependencies = [
- "libc",
- "pilotlight-color",
- "pilotlight-geom",
- "proptest",
- "rayon",
- "serde",
-]
-
-[[package]]
-name = "pilotlight-raw"
-version = "0.22.0"
-dependencies = [
- "chrono",
- "craft-color",
- "craft-color-transform",
- "craft-develop",
- "craft-image-codecs",
- "craft-jxl",
- "craft-raw",
- "craft-tiff",
- "dhat",
- "jixel",
- "pilotlight-color",
- "pilotlight-geom",
- "pilotlight-meta",
- "pilotlight-raster",
- "pilotlight-testkit",
- "miniz_oxide 0.9.1",
- "proptest",
- "rayon",
- "serde",
- "sha2",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "pilotlight-scenes"
-version = "0.22.0"
-dependencies = [
- "craft-image-codecs",
- "pilotlight-color",
- "pilotlight-raster",
- "rayon",
- "serde",
-]
-
-[[package]]
-name = "pilotlight-segment"
-version = "0.22.0"
-dependencies = [
- "candle-core",
- "candle-nn",
- "pilotlight-fetch",
- "pilotlight-testkit",
- "log",
- "rayon",
- "serde",
- "serde_json",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "pilotlight-slideshow"
-version = "0.22.0"
-dependencies = [
- "pilotlight-raster",
- "serde",
- "serde_json",
-]
-
-[[package]]
-name = "pilotlight-sysmem"
-version = "0.22.0"
-
-[[package]]
-name = "pilotlight-testkit"
-version = "0.22.0"
-
-[[package]]
-name = "pilotlight-ui-egui"
-version = "0.22.0"
-dependencies = [
- "craft-ui",
- "craft-update",
- "craft-window",
- "egui",
- "egui_extras",
- "egui_kittest",
- "pilotlight-catalog",
- "pilotlight-codecs",
- "pilotlight-color",
- "pilotlight-denoise",
- "pilotlight-develop",
- "pilotlight-engine",
- "pilotlight-faces",
- "pilotlight-geom",
- "pilotlight-merge",
- "pilotlight-meta",
- "pilotlight-pipeline",
- "pilotlight-preview",
- "pilotlight-raster",
- "pilotlight-slideshow",
- "pilotlight-testkit",
- "log",
- "pollster 1.0.1",
- "serde",
- "serde_json",
- "toml",
- "web-time",
-]
-
-[[package]]
-name = "pilotlight-web"
-version = "0.22.0"
-dependencies = [
- "crc32fast",
- "eframe",
- "egui",
- "js-sys",
- "pilotlight-codecs",
- "pilotlight-color",
- "pilotlight-engine",
- "pilotlight-preview",
- "pilotlight-raster",
- "pilotlight-raw",
- "pilotlight-ui-egui",
- "log",
- "serde",
- "serde_json",
- "wasm-bindgen",
- "wasm-bindgen-futures",
- "web-sys",
-]
-
-[[package]]
-name = "pilotlight-wincolor"
-version = "0.22.0"
-dependencies = [
- "pilotlight-testkit",
- "windows-sys 0.61.2",
-]
-
-[[package]]
 name = "linebender_resource_handle"
 version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -5602,6 +5078,530 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c6fd9027e2d9319be6349febd1db4e8d02aa544921200c9b777720ac34a3aa89"
 dependencies = [
  "siphasher",
+]
+
+[[package]]
+name = "pilotlight"
+version = "0.22.0"
+dependencies = [
+ "chrono",
+ "craft-nightly",
+ "craft-update",
+ "eframe",
+ "egui",
+ "log",
+ "muda",
+ "objc2 0.6.5",
+ "objc2-app-kit 0.3.2",
+ "objc2-foundation 0.3.2",
+ "pilotlight-codecs",
+ "pilotlight-engine",
+ "pilotlight-raster",
+ "pilotlight-sysmem",
+ "pilotlight-testkit",
+ "pilotlight-ui-egui",
+ "pilotlight-wincolor",
+ "pollster 1.0.1",
+ "raw-window-handle",
+ "rfd",
+ "serde_json",
+ "thiserror 2.0.21",
+ "winit",
+ "winresource",
+ "winsafe",
+ "zbus",
+]
+
+[[package]]
+name = "pilotlight-catalog"
+version = "0.22.0"
+dependencies = [
+ "chrono",
+ "crc32fast",
+ "dhat",
+ "log",
+ "pilotlight-develop",
+ "pilotlight-geom",
+ "pilotlight-meta",
+ "pilotlight-raw",
+ "pilotlight-testkit",
+ "proptest",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
+ "web-time",
+ "winapi-util",
+]
+
+[[package]]
+name = "pilotlight-cli"
+version = "0.22.0"
+dependencies = [
+ "dhat",
+ "pilotlight-codecs",
+ "pilotlight-denoise",
+ "pilotlight-engine",
+ "pilotlight-mcp",
+ "pilotlight-merge",
+ "pilotlight-raster",
+ "pilotlight-sysmem",
+ "pilotlight-testkit",
+ "pilotlight-ui-egui",
+ "serde_json",
+]
+
+[[package]]
+name = "pilotlight-codecs"
+version = "0.22.0"
+dependencies = [
+ "bytemuck",
+ "craft-cms",
+ "craft-gainmap",
+ "craft-gif",
+ "craft-heif",
+ "craft-image-codecs",
+ "craft-jpeg",
+ "craft-jxl",
+ "craft-media",
+ "craft-metadata",
+ "craft-psd",
+ "craft-sniff",
+ "craft-tiff",
+ "craft-video",
+ "dhat",
+ "jpeg-encoder 0.7.1",
+ "pilotlight-color",
+ "pilotlight-geom",
+ "pilotlight-raster",
+ "pilotlight-testkit",
+ "proptest",
+ "rayon",
+ "serde",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "pilotlight-color"
+version = "0.22.0"
+dependencies = [
+ "craft-color-transform",
+ "pilotlight-geom",
+ "proptest",
+ "serde",
+]
+
+[[package]]
+name = "pilotlight-denoise"
+version = "0.22.0"
+dependencies = [
+ "faer-core",
+ "miniz_oxide 0.9.1",
+ "pilotlight-denoise-core",
+ "pilotlight-raster",
+ "proptest",
+ "rayon",
+ "serde",
+ "serde_json",
+ "sha2",
+ "thiserror 2.0.21",
+ "web-time",
+]
+
+[[package]]
+name = "pilotlight-denoise-core"
+version = "0.22.0"
+dependencies = [
+ "dhat",
+ "miniz_oxide 0.9.1",
+ "pilotlight-raster",
+ "proptest",
+ "rayon",
+ "serde",
+ "serde_json",
+ "sha2",
+ "thiserror 2.0.21",
+ "web-time",
+]
+
+[[package]]
+name = "pilotlight-develop"
+version = "0.22.0"
+dependencies = [
+ "craft-mime",
+ "miniz_oxide 0.9.1",
+ "pilotlight-color",
+ "pilotlight-geom",
+ "proptest",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "pilotlight-engine"
+version = "0.22.0"
+dependencies = [
+ "ab_glyph",
+ "chrono",
+ "craft-docpath",
+ "craft-heif",
+ "craft-jxl",
+ "craft-mime",
+ "craft-pdf",
+ "craft-plist",
+ "craft-sqlite",
+ "craft-tiff",
+ "craft-zip",
+ "crc32fast",
+ "fs4",
+ "harfrust 0.13.3",
+ "jiff",
+ "libc",
+ "log",
+ "miniz_oxide 0.9.1",
+ "pilotlight-catalog",
+ "pilotlight-codecs",
+ "pilotlight-color",
+ "pilotlight-denoise",
+ "pilotlight-denoise-core",
+ "pilotlight-develop",
+ "pilotlight-faces",
+ "pilotlight-fetch",
+ "pilotlight-geocode",
+ "pilotlight-geom",
+ "pilotlight-gpu",
+ "pilotlight-lensdb",
+ "pilotlight-merge",
+ "pilotlight-meta",
+ "pilotlight-pipeline",
+ "pilotlight-preview",
+ "pilotlight-raster",
+ "pilotlight-raw",
+ "pilotlight-scenes",
+ "pilotlight-segment",
+ "pilotlight-slideshow",
+ "pilotlight-testkit",
+ "rayon",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
+ "unicode-normalization",
+ "unicode-segmentation",
+ "web-time",
+]
+
+[[package]]
+name = "pilotlight-faces"
+version = "0.22.0"
+dependencies = [
+ "matrixmultiply",
+ "ndarray",
+ "pilotlight-testkit",
+ "proptest",
+ "serde",
+ "serde_json",
+ "sha2",
+ "thiserror 2.0.21",
+ "web-time",
+]
+
+[[package]]
+name = "pilotlight-fetch"
+version = "0.22.0"
+dependencies = [
+ "craft-http-url",
+ "log",
+ "rustls",
+ "rustls-rustcrypto",
+ "sha2",
+ "webpki-roots",
+]
+
+[[package]]
+name = "pilotlight-film"
+version = "0.22.0"
+dependencies = [
+ "libm",
+]
+
+[[package]]
+name = "pilotlight-geocode"
+version = "0.22.0"
+dependencies = [
+ "craft-zip",
+ "serde",
+]
+
+[[package]]
+name = "pilotlight-geom"
+version = "0.22.0"
+dependencies = [
+ "proptest",
+ "serde",
+]
+
+[[package]]
+name = "pilotlight-gpu"
+version = "0.22.0"
+dependencies = [
+ "bytemuck",
+ "candle-core",
+ "log",
+ "pilotlight-color",
+ "pilotlight-denoise",
+ "pilotlight-develop",
+ "pilotlight-faces",
+ "pilotlight-geom",
+ "pilotlight-pipeline",
+ "pilotlight-raster",
+ "pilotlight-raw",
+ "pilotlight-scenes",
+ "pilotlight-segment",
+ "pilotlight-testkit",
+ "pollster 1.0.1",
+ "wgpu",
+]
+
+[[package]]
+name = "pilotlight-inpaint"
+version = "0.22.0"
+dependencies = [
+ "craft-develop",
+ "rayon",
+]
+
+[[package]]
+name = "pilotlight-lensdb"
+version = "0.22.0"
+dependencies = [
+ "craft-xml",
+ "pilotlight-develop",
+ "pilotlight-geom",
+]
+
+[[package]]
+name = "pilotlight-mcp"
+version = "0.22.0"
+dependencies = [
+ "craft-mime",
+ "log",
+ "pilotlight-codecs",
+ "pilotlight-engine",
+ "pilotlight-raster",
+ "serde_json",
+]
+
+[[package]]
+name = "pilotlight-merge"
+version = "0.22.0"
+dependencies = [
+ "log",
+ "pilotlight-codecs",
+ "pilotlight-color",
+ "pilotlight-geom",
+ "pilotlight-meta",
+ "pilotlight-raster",
+ "pilotlight-raw",
+ "pilotlight-scenes",
+ "rayon",
+ "serde",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "pilotlight-meta"
+version = "0.22.0"
+dependencies = [
+ "chrono",
+ "craft-heif",
+ "craft-metadata",
+ "craft-psd",
+ "craft-raw",
+ "craft-tiff",
+ "pilotlight-geom",
+ "proptest",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "pilotlight-pipeline"
+version = "0.22.0"
+dependencies = [
+ "craft-cms",
+ "craft-color",
+ "craft-color-transform",
+ "craft-develop",
+ "craft-develop-model",
+ "craft-geom",
+ "craft-image-codecs",
+ "dhat",
+ "pilotlight-color",
+ "pilotlight-develop",
+ "pilotlight-geom",
+ "pilotlight-inpaint",
+ "pilotlight-raster",
+ "pilotlight-raw",
+ "pilotlight-scenes",
+ "proptest",
+ "rayon",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "pilotlight-preview"
+version = "0.22.0"
+dependencies = [
+ "craft-image-codecs",
+ "log",
+ "pilotlight-raster",
+ "siphasher",
+]
+
+[[package]]
+name = "pilotlight-raster"
+version = "0.22.0"
+dependencies = [
+ "libc",
+ "pilotlight-color",
+ "pilotlight-geom",
+ "proptest",
+ "rayon",
+ "serde",
+]
+
+[[package]]
+name = "pilotlight-raw"
+version = "0.22.0"
+dependencies = [
+ "chrono",
+ "craft-color",
+ "craft-color-transform",
+ "craft-develop",
+ "craft-image-codecs",
+ "craft-jxl",
+ "craft-raw",
+ "craft-tiff",
+ "dhat",
+ "jixel",
+ "miniz_oxide 0.9.1",
+ "pilotlight-color",
+ "pilotlight-geom",
+ "pilotlight-meta",
+ "pilotlight-raster",
+ "pilotlight-testkit",
+ "proptest",
+ "rayon",
+ "serde",
+ "sha2",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "pilotlight-scenes"
+version = "0.22.0"
+dependencies = [
+ "craft-image-codecs",
+ "pilotlight-color",
+ "pilotlight-raster",
+ "rayon",
+ "serde",
+]
+
+[[package]]
+name = "pilotlight-segment"
+version = "0.22.0"
+dependencies = [
+ "candle-core",
+ "candle-nn",
+ "log",
+ "pilotlight-fetch",
+ "pilotlight-testkit",
+ "rayon",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "pilotlight-slideshow"
+version = "0.22.0"
+dependencies = [
+ "pilotlight-raster",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "pilotlight-sysmem"
+version = "0.22.0"
+
+[[package]]
+name = "pilotlight-testkit"
+version = "0.22.0"
+
+[[package]]
+name = "pilotlight-ui-egui"
+version = "0.22.0"
+dependencies = [
+ "craft-ui",
+ "craft-update",
+ "craft-window",
+ "egui",
+ "egui_extras",
+ "egui_kittest",
+ "log",
+ "pilotlight-catalog",
+ "pilotlight-codecs",
+ "pilotlight-color",
+ "pilotlight-denoise",
+ "pilotlight-develop",
+ "pilotlight-engine",
+ "pilotlight-faces",
+ "pilotlight-geom",
+ "pilotlight-merge",
+ "pilotlight-meta",
+ "pilotlight-pipeline",
+ "pilotlight-preview",
+ "pilotlight-raster",
+ "pilotlight-slideshow",
+ "pilotlight-testkit",
+ "pollster 1.0.1",
+ "serde",
+ "serde_json",
+ "toml",
+ "web-time",
+]
+
+[[package]]
+name = "pilotlight-web"
+version = "0.22.0"
+dependencies = [
+ "crc32fast",
+ "eframe",
+ "egui",
+ "js-sys",
+ "log",
+ "pilotlight-codecs",
+ "pilotlight-color",
+ "pilotlight-engine",
+ "pilotlight-preview",
+ "pilotlight-raster",
+ "pilotlight-raw",
+ "pilotlight-ui-egui",
+ "serde",
+ "serde_json",
+ "wasm-bindgen",
+ "wasm-bindgen-futures",
+ "web-sys",
+]
+
+[[package]]
+name = "pilotlight-wincolor"
+version = "0.22.0"
+dependencies = [
+ "pilotlight-testkit",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -8255,7 +8255,7 @@ checksum = "589f6da84c646204747d1270a2a5661ea66ed1cced2631d546fdfb155959f9ec"
 [[package]]
 name = "winit"
 version = "0.30.13"
-source = "git+https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc"
+source = "git+https://github.com/vijaysamved-svg/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b3846ee8457d84ee4975110bfda6797c44dc"
 dependencies = [
  "ahash",
  "android-activity",
@@ -8801,14 +8801,14 @@ dependencies = [
 [[patch.unused]]
 name = "egui_demo_lib"
 version = "0.37.0"
-source = "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
+source = "git+https://github.com/vijaysamved-svg/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
 
 [[patch.unused]]
 name = "egui_inspection"
 version = "0.37.0"
-source = "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
+source = "git+https://github.com/vijaysamved-svg/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
 
 [[patch.unused]]
 name = "egui_system_font_provider"
 version = "0.37.0"
-source = "git+https://github.com/storytold/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
+source = "git+https://github.com/vijaysamved-svg/egui.git?rev=6d518fc799681571963842f95b55a6b68431b15a#6d518fc799681571963842f95b55a6b68431b15a"
