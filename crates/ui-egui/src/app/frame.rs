@@ -21,8 +21,8 @@ impl PilotlightApp {
             self.styled = true;
             self.font_language = self.ui.language;
         } else if self.font_language != self.ui.language {
-            // Shared Han characters take the active language's forms (Japanese faces for 日本語,
-            // the Simplified Chinese face for 简体中文): rebuild the fallback order.
+            // The fallback order follows the interface language's script:
+            // rebuild it.
             theme::install_fonts_with_chinese(ctx, self.chinese_font.as_ref());
             self.font_language = self.ui.language;
         } else {

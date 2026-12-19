@@ -1701,8 +1701,6 @@
   "− harder border · + softer border": "− твердіша межа · + м’якша межа",
   "≤  at most": "≤  щонайбільше",
   "≥  at least": "≥  щонайменше",
-  "日本語": "日本語",
-  "繁體中文（台灣）": "繁體中文（台灣）",
   "How to install the model": "Як установити модель",
   "Install the SAM 3 Model": "Установити модель SAM 3",
   "This build can't download the model yet. To install it by hand, put model.safetensors, vocab.json and merges.txt from Meta's facebook/sam3 in the folder above: Object and Describe work as soon as they are there.": "Ця збірка ще не може завантажити модель. Щоб установити її вручну, покладіть model.safetensors, vocab.json і merges.txt із facebook/sam3 від Meta до теки вище: «Об’єкт» і «Описати» працюватимуть одразу після цього.",

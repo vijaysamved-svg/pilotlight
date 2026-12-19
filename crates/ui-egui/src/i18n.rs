@@ -120,9 +120,6 @@ macro_rules! language_table {
 // catalog (`locales/<code>.json`).
 language_table! {
     En, "en";
-    ZhHans, "zh-hans", "简体中文", "Hans", include_str!("../locales/zh-hans.json");
-    ZhHant, "zh-hant", "繁體中文（台灣）", "Hant", include_str!("../locales/zh-hant.json");
-    Ja, "ja", "日本語", "Jpan", include_str!("../locales/ja.json");
     PtBr, "pt-br", "Português (Brasil)", "Latn", include_str!("../locales/pt-br.json");
     Es, "es", "Español", "Latn", include_str!("../locales/es.json");
     De, "de", "Deutsch", "Latn", include_str!("../locales/de.json");
@@ -172,7 +169,7 @@ fn name_sort_key(name: &str) -> String {
         .collect()
 }
 
-// The settings file stores the BCP-47 code (`"zh-hans"`), never the Rust variant name, so a
+// The settings file stores the BCP-47 code (`"pt-br"`), never the Rust variant name, so a
 // language can be renamed in code without invalidating anyone's settings.
 impl Serialize for Locale {
     fn serialize<S: Serializer>(&self, serializer: S) -> Result<S::Ok, S::Error> {
@@ -183,7 +180,11 @@ impl Serialize for Locale {
 impl<'de> Deserialize<'de> for Locale {
     fn deserialize<D: Deserializer<'de>>(deserializer: D) -> Result<Self, D::Error> {
         let code = String::deserialize(deserializer)?;
-        Locale::parse(&code).or_else(|| Locale::parse_tag(&code)).ok_or_else(|| serde::de::Error::custom(format!("unknown language {code:?}")))
+        Locale::parse(&code)
+            .or_else(|| Locale::parse_tag(&code))
+            // Japanese and Chinese are no longer interface languages: a saved choice opens in English.
+            .or_else(|| matches!(code.split(['-', '_']).next(), Some("ja" | "zh")).then_some(Locale::En))
+            .ok_or_else(|| serde::de::Error::custom(format!("unknown language {code:?}")))
     }
 }
 
@@ -207,7 +208,7 @@ pub fn locale_from_tags(tags: &[String]) -> Option<Locale> {
     tags.iter().find_map(|tag| Locale::parse_tag(tag))
 }
 
-/// The UI language "Auto" resolves to: the environment's (`PILOTLIGHT_LANGUAGE=zh-hans`, for
+/// The UI language "Auto" resolves to: the environment's (`PILOTLIGHT_LANGUAGE=pt-br`, for
 /// headless runs), or the host-installed default ([`set_default_language`], the browser's languages
 /// on the web), else English.
 pub fn default_language() -> Locale {

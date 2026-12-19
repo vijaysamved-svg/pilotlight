@@ -7,14 +7,11 @@ português do Brasil. A preferência de idioma é gravada em `language` no `ui.j
   próximas inicializações.
 - Traduzimos menus, edição de fotos, máscaras, recorte, configurações, importação, exportação e as
   principais mensagens de progresso.
-- Menus, telas e o texto com valores variáveis usam as fontes Inter (regular e semibold). Texto em
-  chinês e japonês exibido nos nomes de idioma (por exemplo, 日本語) continua dependendo do repositório
-  de fontes [storytold/craft-fonts](https://github.com/storytold/craft-fonts).
+- Menus, telas e o texto com valores variáveis usam as fontes Inter (regular e semibold).
 - A tradução fica na camada de apresentação. IDs de comandos, nomes de arquivos de fotos e metadados
   digitados pelo usuário nunca são alterados.
 - Erros técnicos, informações complementares e notas de versão não traduzidos aparecem em inglês.
-- A tradução para chinês está em [`localization-zh-hans.md`](localization-zh-hans.md); para japonês,
-  em [`localization-ja.md`](localization-ja.md). Como adicionar outro idioma está em
+- Como adicionar outro idioma está em
   [`localization.md`](localization.md).
 
 ## Manutenção da tradução

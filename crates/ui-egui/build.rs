@@ -33,7 +33,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     Ok(())
 }
 
-/// `ja` → `Ja`, `zh-hans` → `ZhHans`: the `Locale` variant the `language_table!` entry declares.
+/// `de` → `De`, `pt-br` → `PtBr`: the `Locale` variant the `language_table!` entry declares.
 /// The code must be a lowercase BCP-47-like tag (`^[a-z]+(-[a-z]+)*$`), so the variant is always a
 /// valid Rust identifier.
 fn variant_for(code: &str) -> Result<String, String> {

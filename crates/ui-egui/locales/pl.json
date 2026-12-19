@@ -2048,8 +2048,6 @@
   "with a counterpart here come along, the rest is listed.": "z odpowiednikami w tym programie również zostają przeniesione, pozostałe są wypisane.",
   "written by a newer PilotLight is refused with \"this library was written by a newer version of PilotLight\" and left": "zapisana przez nowszą wersję PilotLight zostaje odrzucona z komunikatem „ta biblioteka została zapisana przez nowszą wersję PilotLight” i pozostawiona",
   "written by a newer PilotLight), PilotLight says so and why, and offers Try Again, Choose Another Library…, Continue": "zapisana przez nowszą wersję PilotLight), PilotLight wyjaśnia przyczynę i proponuje Spróbuj ponownie, Wybierz inną bibliotekę… lub Kontynuuj",
-  "日本語": "日本語",
-  "繁體中文（台灣）": "繁體中文（台灣）",
   "This build can't download the model yet. To install it by hand, put model.safetensors, vocab.json and merges.txt from Meta's facebook/sam3 in the folder above: Object and Describe work as soon as they are there.": "Ta wersja programu nie może jeszcze pobrać modelu. Aby zainstalować go ręcznie, umieść pliki model.safetensors, vocab.json i merges.txt od Meta (facebook/sam3) w powyższym folderze: funkcje Obiekt i Opis zadziałają, gdy pliki się tam znajdą.",
   "denoiseModel.accept": "denoiseModel.accept",
   "Add Face Model…": "Dodaj model twarzy…",

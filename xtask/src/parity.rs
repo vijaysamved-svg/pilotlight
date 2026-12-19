@@ -593,7 +593,7 @@ old
     fn reads_the_language_commands_from_menus_rs() {
         let ui_src = Path::new(env!("CARGO_MANIFEST_DIR")).join("../crates/ui-egui/src");
         let ids = ui_command_ids(&menu_sources(&ui_src).unwrap());
-        for id in ["view.detail", "app.language.english", "app.language.japanese", "app.language.simplifiedChinese", "app.language.portuguese"] {
+        for id in ["view.detail", "app.language.english", "app.language.french", "app.language.portuguese"] {
             assert!(ids.iter().any(|known| known == id), "{id} not found");
         }
         assert_eq!(ids.iter().filter(|id| id.as_str() == "app.language.english").count(), 1, "one language command per language");

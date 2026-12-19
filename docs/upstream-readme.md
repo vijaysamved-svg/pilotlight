@@ -24,8 +24,6 @@ logos have been removed; nothing here is made, sponsored or endorsed by the ArtC
 
 <p align="center">
   <a href="README.md">English</a> ·
-  <a href="README.zh-hans.md">简体中文</a> ·
-  <a href="README.zh-hant.md">繁體中文</a>
 </p>
 
 <p align="center">
@@ -494,7 +492,7 @@ CRAFT_FONTS_DIR=../craft-fonts cargo run --release -p pilotlight
 Without it PilotLight builds and runs the same, but Chinese and Japanese text have no glyphs. Fonts are never committed to this
 repo — what goes there is described in the [craft-fonts README](https://github.com/storytold/craft-fonts#readme).
 
-**Interface language:** **Settings → General → Language** (English, 简体中文, 繁體中文（台灣）, 日本語, Português (Brasil), Español, Deutsch, Русский, Français, Українська, Polski, Čeština, Italiano, ქართული, Svenska, Suomi, Bahasa Indonesia, Tiếng Việt); the choice applies immediately and persists. See [docs/localization.md](docs/localization.md).
+**Interface language:** **Settings → General → Language** (English, Português (Brasil), Español, Deutsch, Русский, Français, Українська, Polski, Čeština, Italiano, ქართული, Svenska, Suomi, Bahasa Indonesia, Tiếng Việt); the choice applies immediately and persists. See [docs/localization.md](docs/localization.md).
 
 **Logs:** the desktop app writes its log to standard error and to `logs/pilotlight.log` in its settings folder
 (Linux `$XDG_CONFIG_HOME/pilotlight/logs/`, by default `~/.config/pilotlight/logs/`; macOS

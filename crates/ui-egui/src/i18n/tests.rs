@@ -177,17 +177,10 @@ fn startup_failure_message_names_the_error_and_the_log() {
 fn locale_tags_normalize() {
     assert_eq!(Locale::parse_tag("en"), Some(Locale::En));
     assert_eq!(Locale::parse_tag("en-US"), Some(Locale::En));
-    assert_eq!(Locale::parse_tag("zh-hans"), Some(Locale::ZhHans));
-    assert_eq!(Locale::parse_tag("zh"), Some(Locale::ZhHans));
-    assert_eq!(Locale::parse_tag("zh_CN"), Some(Locale::ZhHans));
-    assert_eq!(Locale::parse_tag("zh-hant"), Some(Locale::ZhHant));
-    assert_eq!(Locale::parse_tag("zh-Hant"), Some(Locale::ZhHant));
-    assert_eq!(Locale::parse_tag("zh-TW"), Some(Locale::ZhHant));
-    assert_eq!(Locale::parse_tag("zh_TW.UTF-8"), Some(Locale::ZhHant));
-    assert_eq!(Locale::parse_tag("zh-HK"), Some(Locale::ZhHant));
-    assert_eq!(Locale::parse_tag("zh-Hant-TW"), Some(Locale::ZhHant));
-    assert_eq!(Locale::parse_tag("zh-CN"), Some(Locale::ZhHans));
-    assert_eq!(Locale::parse_tag("ja_JP.UTF-8"), Some(Locale::Ja));
+    // Japanese and Chinese are not interface languages.
+    for tag in ["zh-hans", "zh", "zh_CN", "zh-TW", "zh-Hant", "ja", "ja_JP.UTF-8"] {
+        assert_eq!(Locale::parse_tag(tag), None, "{tag}");
+    }
     assert_eq!(Locale::parse_tag("pt-br"), Some(Locale::PtBr));
     assert_eq!(Locale::parse_tag("pt-BR"), Some(Locale::PtBr));
     assert_eq!(Locale::parse_tag("pt_BR.UTF-8"), Some(Locale::PtBr));
@@ -219,8 +212,7 @@ fn locale_from_tags_takes_the_first_shipped_language() {
     assert_eq!(locale_from_tags(&["xx-XX".into()]), None);
     assert_eq!(locale_from_tags(&["it-IT".into()]), Some(Locale::It));
     assert_eq!(locale_from_tags(&["xx".into(), "de-DE".into(), "fr".into()]), Some(Locale::De));
-    assert_eq!(locale_from_tags(&["zh-TW".into(), "en".into()]), Some(Locale::ZhHant));
-    assert_eq!(locale_from_tags(&["ja_JP.UTF-8".into(), "en".into()]), Some(Locale::Ja));
+    assert_eq!(locale_from_tags(&["zh-TW".into(), "ja_JP.UTF-8".into(), "fr".into()]), Some(Locale::Fr));
     assert_eq!(locale_from_tags(&["pt".into(), "pt-BR".into()]), Some(Locale::PtBr));
 }
 
@@ -673,10 +665,7 @@ fn source_strings_use_paintable_symbols() {
 #[test]
 fn language_commands_cover_every_language() {
     let commands = [
-        ("app.language.traditionalChinese", Locale::ZhHant),
         ("app.language.english", Locale::En),
-        ("app.language.simplifiedChinese", Locale::ZhHans),
-        ("app.language.japanese", Locale::Ja),
         ("app.language.portuguese", Locale::PtBr),
         ("app.language.french", Locale::Fr),
         ("app.language.spanish", Locale::Es),
@@ -708,11 +697,11 @@ fn preferences_round_trip_and_old_settings_remain_readable() {
     assert_eq!(old.language, Locale::En);
     // Settings written before the language list grew still load.
     let legacy: crate::state::UiState = serde_json::from_str(r#"{"language":"ja"}"#).unwrap();
-    assert_eq!(legacy.language, Locale::Ja);
-    let settings = crate::state::UiState { language: Locale::ZhHans, ..old };
+    assert_eq!(legacy.language, Locale::En, "Japanese is no longer offered: English");
+    let settings = crate::state::UiState { language: Locale::Uk, ..old };
     let saved = serde_json::to_string(&settings).unwrap();
     let restored: crate::state::UiState = serde_json::from_str(&saved).unwrap();
-    assert_eq!(restored.language, Locale::ZhHans);
+    assert_eq!(restored.language, Locale::Uk);
 }
 
 #[test]
@@ -1116,33 +1105,6 @@ fn fonts_ctx(craft: &'static [pilotlight_engine::CraftFont]) -> egui::Context {
     ctx
 }
 
-/// Built with craft-fonts, every CJK language renders with real glyphs (no tofu) in every UI
-/// family, Monospace included.
-#[test]
-fn craft_fonts_render_cjk_in_the_ui() {
-    let samples = [(Locale::Ja, "日本語の文字"), (Locale::ZhHans, "简体中文字"), (Locale::ZhHant, "繁體中文字")];
-    for (language, sample) in samples {
-        if !pilotlight_engine::CRAFT_FONTS.iter().any(|font| font.serves(language.script())) {
-            pilotlight_testkit::skip!(Fonts, "{}: built without a craft-fonts face for {}", language.code(), language.script());
-            continue;
-        }
-        set_language(language);
-        let ctx = fonts_ctx(pilotlight_engine::CRAFT_FONTS);
-        ctx.fonts_mut(|fonts| {
-            for family in [egui::FontFamily::Proportional, egui::FontFamily::Name(crate::theme::FONT_SEMIBOLD.into()), egui::FontFamily::Monospace] {
-                let font = egui::FontId::new(13.0, family);
-                for ch in sample.chars() {
-                    assert!(fonts.has_glyph(&font, ch), "{language:?}: {ch} in {font:?}");
-                }
-                let galley = fonts.layout_no_wrap(sample.into(), font.clone(), egui::Color32::WHITE);
-                let wide = 13.0 * (sample.chars().count() as f32 - 1.0);
-                assert!(galley.size().x > wide, "{language:?} {font:?}: full-width glyphs, {:?}", galley.size());
-            }
-        });
-    }
-    set_language(Locale::En);
-}
-
 /// Built without craft-fonts, the UI (in every language) still installs its fonts and runs;
 /// Latin text keeps Inter.
 #[test]
@@ -1173,45 +1135,45 @@ fn the_ui_works_without_craft_fonts() {
     set_language(Locale::En);
 }
 
-/// Traditional Chinese through the menu command and the control channel, persisted, with
+/// Ukrainian through the menu command and the control channel, persisted, with
 /// localised headings; ids and user text are untouched.
 #[test]
-fn traditional_chinese_switches_through_menu_and_control_and_persists() {
+fn ukrainian_switches_through_menu_and_control_and_persists() {
     use crate::control::{ControlRequest, Outcome};
     let mut app = crate::PilotlightApp::new(pilotlight_engine::Session::with_demo(), Default::default());
-    app.run("app.language.traditionalChinese", serde_json::json!({})).unwrap();
-    assert_eq!(app.ui.language, Locale::ZhHant);
+    app.run("app.language.ukrainian", serde_json::json!({})).unwrap();
+    assert_eq!(app.ui.language, Locale::Uk);
     // Applied at once, not on the next frame.
-    assert_eq!(language(), Locale::ZhHant);
-    assert_eq!(source_label(pilotlight_engine::LibrarySource::All, &app.session.catalog), Locale::ZhHant.tr("All Photos"));
-    assert_eq!(date_group_label("", false), Locale::ZhHant.tr("Unknown Date"));
+    assert_eq!(language(), Locale::Uk);
+    assert_eq!(source_label(pilotlight_engine::LibrarySource::All, &app.session.catalog), Locale::Uk.tr("All Photos"));
+    assert_eq!(date_group_label("", false), Locale::Uk.tr("Unknown Date"));
     assert_eq!(display_time("a-user-value"), "a-user-value");
     assert_eq!(tr("my-photo.jpg"), "my-photo.jpg");
     for id in ["album.addPhotos", "metadata.applyPreset", "label.applySet"] {
         assert_eq!(crate::menubar::display_item_label(id, &serde_json::json!({"id": 1}), "Color"), "Color");
     }
-    assert_eq!(crate::menubar::display_item_label("view.photoGrid", &serde_json::Value::Null, "Color"), Locale::ZhHant.tr("Color"));
+    assert_eq!(crate::menubar::display_item_label("view.photoGrid", &serde_json::Value::Null, "Color"), Locale::Uk.tr("Color"));
     let saved = serde_json::to_string(&app.ui).unwrap();
-    assert!(saved.contains(r#""language":"zh-hant""#), "{saved}");
-    assert_eq!(serde_json::from_str::<crate::state::UiState>(&saved).unwrap().language, Locale::ZhHant);
+    assert!(saved.contains(r#""language":"uk""#), "{saved}");
+    assert_eq!(serde_json::from_str::<crate::state::UiState>(&saved).unwrap().language, Locale::Uk);
     let ctx = egui::Context::default();
     app.ui.language = Locale::En;
-    for code in ["zh-hant", "zh-Hant", "zh-TW", "zh_TW", "zh-HK"] {
+    for code in ["uk", "uk-UA", "uk_UA", "uk_UA.UTF-8"] {
         let (req, _) = ControlRequest::new("ui.set", serde_json::json!({"language": code}));
         let Outcome::Done(reply) = crate::control::handle(&mut app, &ctx, &req) else { panic!("expected a reply") };
         assert_eq!(reply["ok"], true, "{code}");
-        assert_eq!(app.ui.language, Locale::ZhHant, "{code}");
-        assert_eq!(language(), Locale::ZhHant, "{code} applies at once");
+        assert_eq!(app.ui.language, Locale::Uk, "{code}");
+        assert_eq!(language(), Locale::Uk, "{code} applies at once");
     }
     let (req, _) = ControlRequest::new("ui.set", serde_json::json!({"language": "xx"}));
     let Outcome::Done(reply) = crate::control::handle(&mut app, &ctx, &req) else { panic!("expected a reply") };
     assert_eq!(reply["ok"], false);
-    assert_eq!(app.ui.language, Locale::ZhHant);
+    assert_eq!(app.ui.language, Locale::Uk);
     let ids = |app: &crate::PilotlightApp| crate::menus::menu_entries(app).into_iter().map(|entry| entry.id).collect::<Vec<_>>();
-    let chinese_ids = ids(&app);
+    let translated_ids = ids(&app);
     app.run("app.language.english", serde_json::json!({})).unwrap();
     assert_eq!(tr("File"), "File");
-    assert_eq!(chinese_ids, ids(&app));
+    assert_eq!(translated_ids, ids(&app));
 }
 
 /// Dates follow every language's own patterns (English keeps the catalog's wording); a key that
@@ -1244,14 +1206,14 @@ fn date_headings_in_every_language() {
 /// Stock presets and panel headers are translated; a user preset keeps its name, also when it
 /// shares a stock preset's name.
 #[test]
-fn traditional_chinese_presets_and_panel_headers_are_painted() {
+fn ukrainian_presets_and_panel_headers_are_painted() {
     let ctx = egui::Context::default();
     crate::theme::install_fonts(&ctx);
     let mut app = crate::PilotlightApp::new(pilotlight_engine::Session::with_demo(), Default::default());
     app.ui.presets = true;
     let builtin = app.session.presets.iter().find(|p| p.name == "Warm Glow").unwrap().clone();
     app.session.presets.push(pilotlight_develop::Preset { id: "user.test".into(), builtin: false, ..builtin });
-    let zh = Locale::ZhHant;
+    let zh = Locale::Uk;
     for (panel, title) in [(crate::state::RightPanel::Activity, "History"), (crate::state::RightPanel::Versions, "Versions")] {
         app.ui.right = panel;
         let text = painted_text(&ctx, &mut app, zh);

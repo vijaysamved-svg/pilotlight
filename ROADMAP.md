@@ -84,19 +84,17 @@ while lower-layer errors stay English. Detail: [localization-parity.md](docs/loc
 | Language | Code | Translated | Status |
 |---|---|---:|---|
 | English | en | 100% | full (source) |
-| Simplified Chinese | zh-hans | 87% | partial |
 | Spanish | es | 86% | partial |
 | Hindi | hi | 0% | none (no Devanagari shaping) |
 | Arabic | ar | 0% | none (no RTL / shaping) |
 | French | fr | 88% | partial |
 | Portuguese (Brazil) | pt-br | 85% | partial |
 | Indonesian | id | 100% (What's New in English) | partial |
-| Japanese | ja | 87% | partial |
 | German | de | 97% (3,644/3,754) | partial |
 | Korean | ko | 0% | none (no Hangul face) |
 | Vietnamese | vi | 0% | none |
 
-Also shipped: Traditional Chinese (87%), Russian (74%), Ukrainian (99%), Italian (92%), Georgian (100%), Finnish (79%).
+Also shipped: Russian (74%), Ukrainian (99%), Italian (92%), Georgian (100%), Finnish (79%).
 
 ## Upcoming
 
